@@ -15,6 +15,7 @@
 ### 1. 依赖安装
 推荐在 Conda 环境中运行：
 
+```bash
 pip install google-generativeai pymupdf pandas tqdm
 ```
 
